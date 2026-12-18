@@ -1,0 +1,223 @@
+:root {
+    --primary: #2409f0;
+    --primary-dark: #2975e6;
+    --background:  #b6b6b6;
+}
+
+body {
+    background-color: var(--background);
+    font-family: Arial, sans-serif;
+     margin: 0;/*this margin means that remove the extra space from whole our web page*/
+     scroll-behavior: smooth;
+}   
+
+h1 {
+    color: var(--primary);
+}
+
+.intro {
+    color: #444;
+    font-size: 20px;
+}
+
+#main-title {
+    text-align: center;
+}
+
+header {
+    background-color: var(--primary-dark);
+    padding: 24px;
+    margin: 20px;
+    border: 2px solid #1565c0;
+    border-radius: 12px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 20px;
+     
+}
+
+nav a {
+    color: #d6dde5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+     color: #0d47a1;
+     text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section,
+article,
+aside {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+footer {
+    background-color: var(--primary-dark);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px; 
+}
+
+footer nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+    
+}
+
+footer nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+input:not([type='radio']):not([type='checkbox']),
+textarea,
+select {
+    width: 100%;
+    max-width:500px;
+    padding: 10px;
+    margin: 6 px 0 16 px;
+    border: 1px solid #bbb;
+    border-radius: 88px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d47a1;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #f4f6f8;
+    margin-bottom: 0;
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: var(--primary);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+.intro {
+    font-size: 1.25rem;
+}
+
+main {
+    width: 90%;
+
+}
+
+.project-card {
+    padding: 1.5rem;
+
+}
+
+.badge {
+    font-size: 0.75rem;
+}
+
+.project-card:hover {
+    transform: translate(-5px);
+    box-shadow: 0 8px 20px rgb(0, 0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+@media (max-width: 600px){
+    header {
+        margin: 10px;
+        padding: 16px;
+    }
+}
+
+nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+}
+
+main {
+    padding: 12px;
+
+}
+
+section,
+article,
+aside {
+    padding: 16 px;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+.main-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.main-nav a {
+    color: #e1e5ea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-nav a:hover {
+    color: #0d47a1;
+    text-decoration: underline;
+}

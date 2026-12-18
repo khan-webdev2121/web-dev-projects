@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="main-title">Hello, I'm khan</h1>
+        <p class="intro">I am learning we development.</p>
+      
+        <nav class="main-nav" aria-label="Main navigation"> <!--Accessibility-->
+            <a href="goals">Goals</a>
+            <a href="skills">Skills</a>
+            <a href="contact">Contact</a>
+        </nav>
+        <button id="message-button" type="button">Click me</button>
+        <p id="message-text"></p>
+    </header>
+
+    <main>
+   <section id="contact">  
+        
+<h2>Contact me</h2>
+<form id="contact-form" action="#" method="post" enctype="multipart/form-data" novalidate>
+    <label for="name"> Your name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        <br><br>
+        <label for="email">Your email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        <br><br>
+        <label for="message">Your message</label>
+        <br>
+        <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message" required></textarea>
+        <br><br>
+
+        <label for="topic">Topic:</label>
+        <select id="topic" name="topic">
+            <option value="question">Question</option>
+            <option value="job">Job</option>
+            <option value="other">Other</option>
+        </select>
+        <br><br>
+
+        <fieldset style="width: 300px;">
+            <legend>Preferred contact:</legend>
+            <input type="radio" id="contact-email" name="contact" value="email">
+            <label for="contact-email">Email</label>
+            <br><br>
+            <input type="radio" id="contact-phone" name="contact" value="phone">
+            <label for="contact-phone">Phone</label>
+            <br><br>
+        </fieldset>
+
+        <p>Interests:</p>
+
+        <input type="checkbox" id="interest-html" name="interests" value="html">
+        <label for="interest-html">HTML</label>
+
+        <input type="checkbox" id="interest-css" name="interests" value="css">
+        <label for="interest-css">CSS</label>
+
+        <input type="checkbox" id="interest-js" name="interests" value="javascript">
+        <label for="interest-js">Javascript</label>
+        <br><br>
+
+        <label for="age">Your age:</label>
+        <input type="number" id="age" name="age" min="1" max="120">
+        <br><br>
+
+        <label for="birthday">Your birthday:</label>
+        <input type="date" id="birthday" name="birthday">
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" minlength="8">
+        <br><br>
+
+        <label for="photo">Profile photo:</label>
+        <input type="file" id="photo" name="photo" accept="image/*">
+
+        <br><br>
+
+        <button type="submit">Send</button>
+        <button type="reset">Clear</button>
+</form>
+<p id="form-result"></p>
+</section>
+
+<article> <!--for an indepedent text we use article or news like Blog post-->
+    <h2>My learning journey</h2>
+    <p>I am learning HTML and building my frist web pages</p>
+</article>
+
+<aside> <!--we use aside for extra information in a webpage-->
+    <h2>Quick tip</h2>
+    <p>Practice coding every day,even for a short time.</p>
+    <br><br>
+    <audio controls>
+        <source src="audio/my-audio.mp3.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <br><br>
+    <video controls width="400" poster="img/pic1.jpg">
+        <source src="video/my-video.mp4.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+
+</aside>
+<section>
+    <h2>My Projects</h2>
+    <div class="project-grid">
+        <article class="project-card">
+            <h3>Profile page</h3>
+            <span class="badge">New</span>
+            <p>My first HTML page.</p>
+            
+        </article>
+       
+
+        <article class="project-card">
+            <h3>Contact form</h3>
+            <p>A form with CSS styling.</p>
+
+        </article>
+
+        <article class="project-card">
+            <h3>Responsive pages</h3>
+            <p>A page for computer and mobile.</p>
+
+        </article>
+    </div>
+</section>
+
+ </main>
+
+<footer> <!--Semantic Tag is called footer-->
+    <nav class="main-nav" aria-label="Footer navigation"> <!--Accessibility-->
+        <a href="index.html#goals">Goals</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+    <p>&copy; 2026 khan. All rights reserved.</p>
+    
+</footer>
+
+
+</body>
+<script src="script.js"></script>
+</html>
