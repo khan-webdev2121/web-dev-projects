@@ -231,3 +231,24 @@ const savedSkills = JSON.parse(
 console.log(savedSkills);
 
 
+function doubleNumber(number){
+    return number * 2;
+}
+console.log(doubleNumber(7));
+
+function checkAge(age){
+    if (age >= 18) {
+    console.log("You are and adult.");
+    } else {
+        console.log("You are not an adult.");
+    }
+}
+
+checkAge(20);
+checkAge(15);
+const numbers = [5, 10, 15];
+let total = 0;
+for (const number of numbers) {
+    total += number;
+}
+console.log(total);
