@@ -5,6 +5,7 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 import Profile from "./Profile.jsx";
 import TodoList from "./TodoList.jsx";
+import ProfileCard from "./ProfileCard.tsx";
 
 
 
@@ -44,6 +45,7 @@ useEffect(() => {
           <Profile name={myName} goal="React" />
           <Profile name="Ali" goal="HTML" />
           <TodoList/>
+          <ProfileCard name="Khan" goal="TypeScript" age={25} />
         </div>
         <button
           type="button"
