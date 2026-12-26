@@ -6,6 +6,7 @@ import './App.css'
 import Profile from "./Profile.jsx";
 import TodoList from "./TodoList.jsx";
 import ProfileCard from "./ProfileCard.tsx";
+import ApiTasks from "./ApiTasks.jsx";
 
 
 
@@ -46,6 +47,7 @@ useEffect(() => {
           <Profile name="Ali" goal="HTML" />
           <TodoList/>
           <ProfileCard name="Khan" goal="TypeScript" age={25} />
+          <ApiTasks />
         </div>
         <button
           type="button"
